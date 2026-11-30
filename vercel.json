@@ -1,6 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/register", "destination": "/index.html" },
-    { "source": "/register/", "destination": "/index.html" }
-  ]
-}
